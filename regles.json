@@ -1,0 +1,65 @@
+[
+    {
+        "ip_source": "192.168.12.12",
+        "ip_destination": "172.16.120.10",
+        "port": 25,
+        "protocole": "UDP",
+        "action": "DROP"
+    },
+    {
+        "ip_source": "160.140.12.1",
+        "ip_destination": "145.12.1.1",
+        "port": 236,
+        "protocole": "ICMP",
+        "action": "ACCEPT"
+    },
+    {
+        "ip_source": "152.168.12.1",
+        "ip_destination": "10.15.10.1",
+        "port": 180,
+        "protocole": "UDP",
+        "action": "ACCEPT"
+    },
+    {
+        "ip_source": "192.168.1.1",
+        "ip_destination": "10.15.10.1",
+        "port": 180,
+        "protocole": "UDP",
+        "action": "DROP"
+    },
+    {
+        "ip_source": "110.168.30.22",
+        "ip_destination": "162.168.1.1",
+        "port": 6532,
+        "protocole": "TCP",
+        "action": "ACCEPT"
+    },
+    {
+        "ip_source": "128.12.16.240",
+        "ip_destination": "128.15.15.12",
+        "port": 2,
+        "protocole": "UDP",
+        "action": "ACCEPT"
+    },
+    {
+        "ip_source": "128.12.16.240",
+        "ip_destination": "128.15.15.12",
+        "port": 22,
+        "protocole": "ICMP",
+        "action": "ACCEPT"
+    },
+    {
+        "ip_source": "2001:0db8:85a3::8a2e:0370:7334",
+        "ip_destination": "2001:0db8:85a3::8a2e:0350:7334",
+        "port": 123,
+        "protocole": "UDP",
+        "action": "DROP"
+    },
+    {
+        "ip_source": "169.169.12.15",
+        "ip_destination": "13.12.153.120",
+        "port": 180,
+        "protocole": "UDP",
+        "action": "ACCEPT"
+    }
+]
